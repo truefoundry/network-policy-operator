@@ -79,4 +79,6 @@ jobs:
       image_tag: ${{ needs.prepare.outputs.tag }}
       artifactory_registry_url: ${{ vars.TRUEFOUNDRY_ARTIFACTORY_REGISTRY_URL || 'tfy.jfrog.io' }}
       artifactory_repository_url: ${{ vars.TRUEFOUNDRY_ARTIFACTORY_PUBLIC_DOCKER_REGISTRY || 'tfy.jfrog.io/tfy-images' }}
+      # TODO: set enable_quay: true and quay_org once JFrog OIDC is fully in place (and quay-push GitHub Environment + Quay robot federation are configured).
+      enable_quay: false
       enable_jfrog: true
